@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 21:58:00",
-  "total": 2723,
+  "updated_at": "2026-12-18 21:46:37",
+  "total": 2734,
   "items": [
     {
       "case_no": "대구지방법원2024타경9532",
@@ -20100,27 +20100,6 @@
       "collected_at": "2026-09-12"
     },
     {
-      "case_no": "대구지방법원2025타경9727 선택",
-      "court": "대구지방법원",
-      "address": "대구광역시 북구 칠성동2가 2-2 침산1차푸르지오 105동 32층3206호",
-      "apt_name": "침산1차푸르지오",
-      "area": "123.400",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 68100,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.10.01",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-09-12"
-    },
-    {
       "case_no": "대구지방법원2026타경100582 선택",
       "court": "대구지방법원",
       "address": "대구광역시 북구 학정동 982 칠곡2차한라하우젠트 203동 1층102호",
@@ -33288,27 +33267,6 @@
       "collected_at": "2026-11-03"
     },
     {
-      "case_no": "대구서부지원2026타경3727",
-      "court": "대구서부지원",
-      "address": "대구광역시 달성군 화원읍 성산리 501 태왕 101동 1층102호",
-      "apt_name": "태왕",
-      "area": "134.73",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 24500,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
       "case_no": "대구서부지원2026타경3817",
       "court": "대구서부지원",
       "address": "대구광역시 달서구 도원동 677-1 롯데캐슬레이크 101동 8층805호",
@@ -33318,27 +33276,6 @@
       "direction": "",
       "item_type": "아파트",
       "appraisal": 29300,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3835",
-      "court": "대구서부지원",
-      "address": "대구광역시 달서구 진천동 472 세광아파트 101동 10층1007호",
-      "apt_name": "세광아파트",
-      "area": "59.79",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 15800,
       "min_price": 0,
       "discount": 0,
       "bid_date": "2026.11.17",
@@ -33727,132 +33664,6 @@
       "detail_url": "",
       "blog_url": "",
       "collected_at": "2026-11-17"
-    },
-    {
-      "case_no": "대구서부지원2026타경37872026타경4370(중복)2026타경3786(병합)",
-      "court": "대구서부지원",
-      "address": "대구광역시 달성군 현풍읍 중리 486 대구테크노폴리스서한이다음 104동 5층505호",
-      "apt_name": "대구테크노폴리스서한이다음",
-      "area": "84.8271",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 23500,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3865",
-      "court": "대구서부지원",
-      "address": "대구광역시 달성군 현풍읍 중리 480 대구테크노폴리스남해오네뜨1차 107동 6층603호",
-      "apt_name": "대구테크노폴리스남해오네뜨1차",
-      "area": "59.9573",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 17600,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3919",
-      "court": "대구서부지원",
-      "address": "대구광역시 달성군 다사읍 죽곡리 152 강창태성그린시티 101동 2층208호",
-      "apt_name": "강창태성그린시티",
-      "area": "59.88",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 14700,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3961",
-      "court": "대구서부지원",
-      "address": "대구광역시 달성군 다사읍 매곡리 229-7 대실역블루핀34 4층403호",
-      "apt_name": "대실역블루핀34",
-      "area": "84.5888",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 44200,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3967",
-      "court": "대구서부지원",
-      "address": "대구광역시 달서구 본리동 401-1 달서유림노르웨이숲아파트 9층101-903호",
-      "apt_name": "달서유림노르웨이숲아파트",
-      "area": "84.960",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 27400,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구서부지원2026타경3986",
-      "court": "대구서부지원",
-      "address": "대구광역시 달서구 용산동 807 용산우방타운 103동 1층101호",
-      "apt_name": "용산우방타운",
-      "area": "119.490",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 32500,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.17",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
     },
     {
       "case_no": "경주지원2026타경10166",
@@ -34305,27 +34116,6 @@
       "direction": "",
       "item_type": "아파트",
       "appraisal": 22000,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.11.18",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-03"
-    },
-    {
-      "case_no": "대구지방법원2025타경1220 선택",
-      "court": "대구지방법원",
-      "address": "대구광역시 북구 침산동 400-1 침산쌍용아파트 101동 12층1202호",
-      "apt_name": "침산쌍용아파트",
-      "area": "134.92",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 40500,
       "min_price": 0,
       "discount": 0,
       "bid_date": "2026.11.18",
@@ -40143,27 +39933,6 @@
       "direction": "",
       "item_type": "아파트",
       "appraisal": 17200,
-      "min_price": 0,
-      "discount": 0,
-      "bid_date": "2026.12.07",
-      "status": "진행",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "documents": [],
-      "detail_url": "",
-      "blog_url": "",
-      "collected_at": "2026-11-21"
-    },
-    {
-      "case_no": "포항지원2025타경3743 선택",
-      "court": "포항지원",
-      "address": "경상북도 포항시 북구 용흥동 366 3차우방타운 121동 13층1305호",
-      "apt_name": "3차우방타운",
-      "area": "84.98",
-      "floor": "",
-      "direction": "",
-      "item_type": "아파트",
-      "appraisal": 13500,
       "min_price": 0,
       "discount": 0,
       "bid_date": "2026.12.07",
@@ -50085,7 +49854,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100101",
@@ -50106,7 +49875,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경8439",
@@ -50127,7 +49896,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경424",
@@ -50169,7 +49938,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경98742026타경100358(중복)",
@@ -50190,7 +49959,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경389",
@@ -50211,7 +49980,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경3599",
@@ -50232,7 +50001,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경589",
@@ -50253,7 +50022,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10134",
@@ -50274,7 +50043,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10166",
@@ -50295,7 +50064,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10212",
@@ -50316,7 +50085,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1022",
@@ -50337,7 +50106,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "안동지원2026타경100006",
@@ -50358,7 +50127,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2024타경4064",
@@ -50379,7 +50148,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경614",
@@ -50400,7 +50169,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경619",
@@ -50421,7 +50190,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4069",
@@ -50442,7 +50211,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4325",
@@ -50463,7 +50232,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4335",
@@ -50484,7 +50253,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4370",
@@ -50505,7 +50274,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4385",
@@ -50526,7 +50295,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4390",
@@ -50547,7 +50316,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경389 선택",
@@ -51051,7 +50820,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경1324",
@@ -51072,7 +50841,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9659",
@@ -51093,7 +50862,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4400",
@@ -51114,7 +50883,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3068",
@@ -51135,7 +50904,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3073",
@@ -51156,7 +50925,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3058",
@@ -51177,7 +50946,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3063",
@@ -51198,7 +50967,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1131",
@@ -51219,7 +50988,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1144",
@@ -51240,7 +51009,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100128",
@@ -51261,7 +51030,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100139",
@@ -51282,7 +51051,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100217",
@@ -51303,7 +51072,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100457",
@@ -51324,7 +51093,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1004832026타경102316(중복)",
@@ -51345,7 +51114,175 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3727",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 화원읍 성산리 501 태왕 101동 1층102호",
+      "apt_name": "태왕",
+      "area": "134.73",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 24500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3835",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 진천동 472 세광아파트 101동 10층1007호",
+      "apt_name": "세광아파트",
+      "area": "59.79",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 15800,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경37872026타경4370(중복)2026타경3786(병합)",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 현풍읍 중리 486 대구테크노폴리스서한이다음 104동 5층505호",
+      "apt_name": "대구테크노폴리스서한이다음",
+      "area": "84.8271",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 23500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3865",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 현풍읍 중리 480 대구테크노폴리스남해오네뜨1차 107동 6층603호",
+      "apt_name": "대구테크노폴리스남해오네뜨1차",
+      "area": "59.9573",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 17600,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3919",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 다사읍 죽곡리 152 강창태성그린시티 101동 2층208호",
+      "apt_name": "강창태성그린시티",
+      "area": "59.88",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 14700,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3961",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 다사읍 매곡리 229-7 대실역블루핀34 4층403호",
+      "apt_name": "대실역블루핀34",
+      "area": "84.5888",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 44200,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3967",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 본리동 401-1 달서유림노르웨이숲아파트 9층101-903호",
+      "apt_name": "달서유림노르웨이숲아파트",
+      "area": "84.960",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 27400,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3986",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 용산동 807 용산우방타운 103동 1층101호",
+      "apt_name": "용산우방타운",
+      "area": "119.490",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 32500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경3067",
@@ -51366,7 +51303,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경32009",
@@ -51387,7 +51324,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경196",
@@ -51408,7 +51345,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경203",
@@ -51429,7 +51366,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100134",
@@ -51450,7 +51387,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1098",
@@ -51471,7 +51408,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100426",
@@ -51492,7 +51429,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100450",
@@ -51513,7 +51450,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100566",
@@ -51534,7 +51471,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9203",
@@ -51555,7 +51492,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2024타경10570",
@@ -51576,7 +51513,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9940",
@@ -51597,7 +51534,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9963",
@@ -51618,7 +51555,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10183",
@@ -51639,7 +51576,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경6158",
@@ -51660,7 +51597,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2025타경10570",
@@ -51681,7 +51618,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경102192026타경140(중복)",
@@ -51702,7 +51639,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경10263",
@@ -51723,7 +51660,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2025타경10570 선택",
@@ -52332,7 +52269,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경10339",
@@ -52353,7 +52290,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경10359",
@@ -52374,7 +52311,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1206",
@@ -52395,7 +52332,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100592",
@@ -52416,7 +52353,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100646",
@@ -52437,7 +52374,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100687",
@@ -52458,7 +52395,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100714",
@@ -52479,7 +52416,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100871",
@@ -52500,7 +52437,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100956",
@@ -52521,7 +52458,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경37381",
@@ -52542,7 +52479,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경220",
@@ -52563,7 +52500,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경226",
@@ -52584,7 +52521,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경238",
@@ -52605,7 +52542,217 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경36372026타경4708(중복)",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 다사읍 서재리 1068-5 와룡건영캐스빌 108동 8층802호",
+      "apt_name": "와룡건영캐스빌",
+      "area": "84.9910",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 15700,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경3955",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 죽전동 270-31 하나로프린스빌 6층602호",
+      "apt_name": "하나로프린스빌",
+      "area": "84.79",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 20000,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4032",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 상인동 1106-1 상인동화아이위시 102동 2층206호",
+      "apt_name": "상인동화아이위시",
+      "area": "84.94",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 20000,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4046",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 상인동 1596 상인화성파크드림 2104동 3층305호",
+      "apt_name": "상인화성파크드림",
+      "area": "84.99",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 39500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4081",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 진천동 223-25 대금풀하우스2차 3층301호",
+      "apt_name": "대금풀하우스2차",
+      "area": "83.87",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 18500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4082",
+      "court": "대구서부지원",
+      "address": "대구광역시 달성군 유가읍 봉리 627 대구테크노폴리스반도유보라아이비파크 101동 11층1102호",
+      "apt_name": "대구테크노폴리스반도유보라아이비파크",
+      "area": "70.3895",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 22300,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4093",
+      "court": "대구서부지원",
+      "address": "대구광역시 서구 내당동 308-11 삼익뉴타운 305동 2층213호",
+      "apt_name": "삼익뉴타운",
+      "area": "65.79",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 17400,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4099",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 본동 276 3차그린맨션아파트 311동 10층1007호",
+      "apt_name": "3차그린맨션아파트",
+      "area": "110.97",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 27200,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4105",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 도원동 1429 한실들마을 514동 4층404호",
+      "apt_name": "한실들마을",
+      "area": "59.76",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 13300,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구서부지원2026타경4153",
+      "court": "대구서부지원",
+      "address": "대구광역시 달서구 파호동 89 삼성명가타운 208동 1층101호",
+      "apt_name": "삼성명가타운",
+      "area": "84.971",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 22900,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2026.12.22",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101100",
@@ -52626,7 +52773,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101228",
@@ -52647,7 +52794,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101254",
@@ -52668,7 +52815,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101268",
@@ -52689,7 +52836,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101373",
@@ -52710,7 +52857,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101385",
@@ -52731,7 +52878,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경1190",
@@ -52752,7 +52899,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10173",
@@ -52773,7 +52920,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경1190 선택",
@@ -53004,7 +53151,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2024타경121418",
@@ -53025,7 +53172,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경6905",
@@ -53046,7 +53193,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경13502026타경103107(중복)",
@@ -53067,7 +53214,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1363",
@@ -53088,7 +53235,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100404",
@@ -53109,7 +53256,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101526",
@@ -53130,7 +53277,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101550",
@@ -53151,7 +53298,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101576",
@@ -53172,7 +53319,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-16"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4130",
@@ -53193,7 +53340,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경5252025타경582(중복)",
@@ -53214,7 +53361,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4150",
@@ -53235,7 +53382,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경580",
@@ -53256,7 +53403,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4306",
@@ -53277,7 +53424,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4391",
@@ -53298,7 +53445,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4396",
@@ -53319,7 +53466,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4416",
@@ -53340,7 +53487,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4426",
@@ -53361,7 +53508,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경16",
@@ -53382,7 +53529,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3014",
@@ -53403,7 +53550,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3024",
@@ -53424,7 +53571,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3029",
@@ -53445,7 +53592,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3044",
@@ -53466,7 +53613,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경525 선택",
@@ -53781,7 +53928,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경26",
@@ -53802,7 +53949,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3059",
@@ -53823,7 +53970,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3114",
@@ -53844,7 +53991,28 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "포항지원2025타경3743 선택",
+      "court": "포항지원",
+      "address": "경상북도 포항시 북구 용흥동 366 3차우방타운 121동 13층1305호",
+      "apt_name": "3차우방타운",
+      "area": "84.98",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 13500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2027.01.04",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경3945 선택",
@@ -53865,7 +54033,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경3886 선택",
@@ -53886,7 +54054,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4122 선택",
@@ -53907,7 +54075,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4152 선택",
@@ -53928,7 +54096,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4178 선택",
@@ -53949,7 +54117,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경481 선택",
@@ -53970,7 +54138,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4096 선택",
@@ -53991,7 +54159,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3021 선택",
@@ -54012,7 +54180,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경391 선택",
@@ -54033,7 +54201,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4126 선택",
@@ -54054,7 +54222,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4216 선택",
@@ -54075,7 +54243,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경49 선택",
@@ -54096,7 +54264,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3081 선택",
@@ -54117,7 +54285,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3091 선택",
@@ -54138,7 +54306,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3146 선택",
@@ -54159,7 +54327,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3167 선택",
@@ -54180,7 +54348,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경3552 선택",
@@ -54201,7 +54369,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4146 선택",
@@ -54222,7 +54390,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4171 선택",
@@ -54243,7 +54411,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4211 선택",
@@ -54264,7 +54432,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4221 선택",
@@ -54285,7 +54453,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4226 선택",
@@ -54306,7 +54474,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4241 선택",
@@ -54327,7 +54495,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4256 선택",
@@ -54348,7 +54516,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4262 선택",
@@ -54369,7 +54537,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4302 선택",
@@ -54390,7 +54558,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2025타경4312 선택",
@@ -54411,7 +54579,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경130 선택",
@@ -54432,7 +54600,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3206 선택",
@@ -54453,7 +54621,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3231 선택",
@@ -54474,7 +54642,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3236 선택",
@@ -54495,7 +54663,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3247 선택",
@@ -54516,7 +54684,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3258 선택",
@@ -54537,7 +54705,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3281 선택",
@@ -54558,7 +54726,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "포항지원2026타경3306 선택",
@@ -54579,7 +54747,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31704 선택",
@@ -54600,7 +54768,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2023타경38660 선택",
@@ -54621,7 +54789,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31193 선택",
@@ -54642,7 +54810,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경4565 선택",
@@ -54663,7 +54831,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경31772 선택",
@@ -54684,7 +54852,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31607 선택",
@@ -54705,7 +54873,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31789 선택",
@@ -54726,7 +54894,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경32200 선택",
@@ -54747,7 +54915,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2024타경129115 선택",
@@ -54768,7 +54936,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1077 선택",
@@ -54789,7 +54957,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101192 선택",
@@ -54810,7 +54978,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100875 선택",
@@ -54831,7 +54999,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9813 선택",
@@ -54852,7 +55020,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1339 선택",
@@ -54873,7 +55041,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101349 선택",
@@ -54894,7 +55062,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101439 선택",
@@ -54915,7 +55083,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101451 선택",
@@ -54936,7 +55104,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101491 선택",
@@ -54957,7 +55125,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101503 선택",
@@ -54978,7 +55146,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101540 선택",
@@ -54999,7 +55167,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101565 선택",
@@ -55020,7 +55188,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101616 선택",
@@ -55041,7 +55209,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101629 선택",
@@ -55062,7 +55230,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101654 선택",
@@ -55083,7 +55251,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101667 선택",
@@ -55104,7 +55272,28 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구지방법원2025타경9441 선택",
+      "court": "대구지방법원",
+      "address": "대구광역시 중구 동인동4가 470-2 동부상가아파트 가동 3층31호",
+      "apt_name": "동부상가아파트 가동",
+      "area": "62.12",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 63000000,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2027.01.06",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31482 선택",
@@ -55125,7 +55314,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9452 선택",
@@ -55146,7 +55335,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101204 선택",
@@ -55167,7 +55356,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101374 선택",
@@ -55188,7 +55377,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101386 선택",
@@ -55209,7 +55398,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2024타경112636 선택",
@@ -55230,7 +55419,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1221 선택",
@@ -55251,7 +55440,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1338 선택",
@@ -55272,7 +55461,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경4166 선택",
@@ -55293,7 +55482,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경32206 선택",
@@ -55314,7 +55503,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3022 선택",
@@ -55335,7 +55524,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3208 선택",
@@ -55356,7 +55545,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3250 선택",
@@ -55377,7 +55566,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3280 선택",
@@ -55398,7 +55587,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3304 선택",
@@ -55419,7 +55608,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3382 선택",
@@ -55440,7 +55629,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3401 선택",
@@ -55461,7 +55650,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경6455 선택",
@@ -55482,7 +55671,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경8039 선택",
@@ -55503,7 +55692,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경8680 선택",
@@ -55545,7 +55734,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1028 선택",
@@ -55566,7 +55755,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100235 선택",
@@ -55587,7 +55776,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100338 선택",
@@ -55608,7 +55797,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경7797 선택",
@@ -55650,7 +55839,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9226 선택",
@@ -55671,7 +55860,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경10080 선택",
@@ -55692,7 +55881,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경32233 선택",
@@ -55713,7 +55902,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "상주지원2025타경207 선택",
@@ -55734,7 +55923,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3741 선택",
@@ -55755,7 +55944,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3849 선택",
@@ -55776,7 +55965,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3969 선택",
@@ -55797,7 +55986,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3993 선택",
@@ -55818,7 +56007,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경37589 선택",
@@ -55839,7 +56028,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경2832 선택",
@@ -55860,7 +56049,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3915 선택",
@@ -55881,7 +56070,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4023 선택",
@@ -55902,7 +56091,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4054 선택",
@@ -55923,7 +56112,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4060 선택",
@@ -55944,7 +56133,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4077 선택",
@@ -55965,7 +56154,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4114 선택",
@@ -55986,7 +56175,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2025타경10785 선택",
@@ -56007,7 +56196,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "상주지원2025타경241 선택",
@@ -56028,7 +56217,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "상주지원2025타경5461 선택",
@@ -56049,7 +56238,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "김천지원2025타경11357 선택",
@@ -56238,7 +56427,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3828 선택",
@@ -56259,7 +56448,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3852 선택",
@@ -56280,7 +56469,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2024타경41991 선택",
@@ -56301,7 +56490,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100114 선택",
@@ -56322,7 +56511,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100165 선택",
@@ -56343,7 +56532,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100402 선택",
@@ -56364,7 +56553,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100519 선택",
@@ -56385,7 +56574,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100584 선택",
@@ -56406,7 +56595,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3409 선택",
@@ -56427,7 +56616,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경32237 선택",
@@ -56448,7 +56637,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2025타경31968 선택",
@@ -56469,7 +56658,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경741 선택",
@@ -56490,7 +56679,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경1205 선택",
@@ -56511,7 +56700,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1155 선택",
@@ -56532,7 +56721,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경1196 선택",
@@ -56553,7 +56742,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100370 선택",
@@ -56574,7 +56763,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100718 선택",
@@ -56595,7 +56784,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100783 선택",
@@ -56616,7 +56805,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100808 선택",
@@ -56637,7 +56826,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100835 선택",
@@ -56658,7 +56847,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경202 선택",
@@ -56679,7 +56868,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경207 선택",
@@ -56700,7 +56889,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경219 선택",
@@ -56721,7 +56910,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경3870 선택",
@@ -56742,7 +56931,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4038 선택",
@@ -56763,7 +56952,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구서부지원2026타경4073 선택",
@@ -56784,7 +56973,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100511 선택",
@@ -56805,7 +56994,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100194 선택",
@@ -56826,7 +57015,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "김천지원2025타경11272 선택",
@@ -56868,7 +57057,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경100671 선택",
@@ -56889,7 +57078,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101185 선택",
@@ -56910,7 +57099,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2026타경101262 선택",
@@ -56931,7 +57120,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9736 선택",
@@ -56952,7 +57141,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "김천지원2025타경458 선택",
@@ -56973,7 +57162,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경10256 선택",
@@ -56994,7 +57183,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "대구지방법원2025타경9767 선택",
@@ -57015,7 +57204,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "상주지원2025타경5408 선택",
@@ -57036,7 +57225,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2025타경10750 선택",
@@ -57057,7 +57246,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "김천지원2024타경10760 선택",
@@ -57078,7 +57267,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "경주지원2026타경10289 선택",
@@ -57099,7 +57288,28 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
+    },
+    {
+      "case_no": "대구지방법원2025타경1220 선택",
+      "court": "대구지방법원",
+      "address": "대구광역시 북구 침산동 400-1 침산쌍용아파트 101동 12층1202호",
+      "apt_name": "침산쌍용아파트",
+      "area": "134.92",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 40500,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2027.01.21",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "영덕지원2025타경10187 선택",
@@ -57123,6 +57333,27 @@
       "collected_at": "2026-12-10"
     },
     {
+      "case_no": "대구지방법원2025타경9727 선택",
+      "court": "대구지방법원",
+      "address": "대구광역시 북구 칠성동2가 2-2 침산1차푸르지오 105동 32층3206호",
+      "apt_name": "침산1차푸르지오",
+      "area": "123.400",
+      "floor": "",
+      "direction": "",
+      "item_type": "아파트",
+      "appraisal": 68100,
+      "min_price": 0,
+      "discount": 0,
+      "bid_date": "2027.01.27",
+      "status": "진행",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "documents": [],
+      "detail_url": "",
+      "blog_url": "",
+      "collected_at": "2026-12-18"
+    },
+    {
       "case_no": "안동지원2025타경11030 선택",
       "court": "안동지원",
       "address": "경상북도 영주시 영주동 513-3 동진타워아파트 11층1105호",
@@ -57141,7 +57372,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "안동지원2025타경11375 선택",
@@ -57162,7 +57393,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     },
     {
       "case_no": "안동지원2025타경100471 선택",
@@ -57183,7 +57414,7 @@
       "documents": [],
       "detail_url": "",
       "blog_url": "",
-      "collected_at": "2026-12-17"
+      "collected_at": "2026-12-18"
     }
   ]
 }
